@@ -74,6 +74,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0001-two-sum) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0202-happy-number](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0202-happy-number) |
 ## Math
@@ -104,6 +105,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0001-two-sum) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Divide and Conquer
