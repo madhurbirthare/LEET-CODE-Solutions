@@ -101,12 +101,14 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 ## Bit Manipulation
 |  |
 | ------- |
+| [0136-single-number](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0136-single-number) |
 | [0342-power-of-four](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0342-power-of-four) |
 ## Array
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0001-two-sum) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0136-single-number](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0136-single-number) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Divide and Conquer
 |  |
