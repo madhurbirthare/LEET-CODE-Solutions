@@ -89,6 +89,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 ## Two Pointers
 |  |
 | ------- |
+| [0086-partition-list](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0086-partition-list) |
 | [0202-happy-number](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0202-happy-number) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -150,4 +151,8 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 |  |
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0219-contains-duplicate-ii) |
+## Linked List
+|  |
+| ------- |
+| [0086-partition-list](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0086-partition-list) |
 <!---LeetCode Topics End-->
