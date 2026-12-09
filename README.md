@@ -108,6 +108,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 | ------- |
 | [0001-two-sum](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0001-two-sum) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0136-single-number) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Divide and Conquer
@@ -139,4 +140,8 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 |  |
 | ------- |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 <!---LeetCode Topics End-->
