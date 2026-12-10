@@ -94,6 +94,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 | ------- |
 | [0086-partition-list](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0086-partition-list) |
 | [0202-happy-number](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0202-happy-number) |
+| [0283-move-zeroes](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0283-move-zeroes) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -118,6 +119,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 | [0136-single-number](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0136-single-number) |
 | [0219-contains-duplicate-ii](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0268-missing-number) |
+| [0283-move-zeroes](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0283-move-zeroes) |
 | [0739-daily-temperatures](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0739-daily-temperatures) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Divide and Conquer
