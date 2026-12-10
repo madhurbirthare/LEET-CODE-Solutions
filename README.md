@@ -79,10 +79,12 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0202-happy-number](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0202-happy-number) |
 | [0219-contains-duplicate-ii](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0219-contains-duplicate-ii) |
+| [0268-missing-number](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0268-missing-number) |
 ## Math
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0202-happy-number) |
+| [0268-missing-number](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0342-power-of-four) |
 | [0670-maximum-swap](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0670-maximum-swap) |
@@ -105,6 +107,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 |  |
 | ------- |
 | [0136-single-number](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0136-single-number) |
+| [0268-missing-number](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0342-power-of-four) |
 ## Array
 |  |
@@ -114,6 +117,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0136-single-number) |
 | [0219-contains-duplicate-ii](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0219-contains-duplicate-ii) |
+| [0268-missing-number](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0268-missing-number) |
 | [0739-daily-temperatures](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0739-daily-temperatures) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Divide and Conquer
@@ -140,6 +144,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 ## Binary Search Tree
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0268-missing-number) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Monotonic Stack
 |  |
@@ -158,4 +163,8 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 |  |
 | ------- |
 | [0086-partition-list](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0086-partition-list) |
+## Sorting
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
