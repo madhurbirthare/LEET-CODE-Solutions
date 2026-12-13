@@ -7,6 +7,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0094-binary-tree-inorder-traversal) |
+| [0503-next-greater-element-ii](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0739-daily-temperatures) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Tree
@@ -129,6 +130,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 | [0268-missing-number](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0485-max-consecutive-ones) |
+| [0503-next-greater-element-ii](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0503-next-greater-element-ii) |
 | [0724-find-pivot-index](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0739-daily-temperatures) |
 | [0977-squares-of-a-sorted-array](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0977-squares-of-a-sorted-array) |
@@ -163,6 +165,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 ## Monotonic Stack
 |  |
 | ------- |
+| [0503-next-greater-element-ii](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0739-daily-temperatures) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Dynamic Programming
