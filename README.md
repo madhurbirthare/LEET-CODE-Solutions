@@ -96,6 +96,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 ## Two Pointers
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0086-partition-list](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0086-partition-list) |
 | [0202-happy-number](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0202-happy-number) |
@@ -120,6 +121,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0001-two-sum) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0136-single-number) |
