@@ -100,6 +100,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 | [0026-remove-duplicates-from-sorted-array](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0086-partition-list](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0086-partition-list) |
+| [0088-merge-sorted-array](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0088-merge-sorted-array) |
 | [0202-happy-number](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0283-move-zeroes) |
 | [0977-squares-of-a-sorted-array](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0977-squares-of-a-sorted-array) |
@@ -123,6 +124,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 | ------- |
 | [0001-two-sum](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0088-merge-sorted-array](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0088-merge-sorted-array) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0136-single-number) |
@@ -184,6 +186,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 ## Sorting
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0088-merge-sorted-array) |
 | [0268-missing-number](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0268-missing-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 ## Prefix Sum
