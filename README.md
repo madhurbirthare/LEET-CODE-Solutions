@@ -100,6 +100,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0027-remove-element](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0027-remove-element) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0086-partition-list](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0086-partition-list) |
 | [0088-merge-sorted-array](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0088-merge-sorted-array) |
@@ -127,6 +128,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 | ------- |
 | [0001-two-sum](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0027-remove-element](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0088-merge-sorted-array) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
