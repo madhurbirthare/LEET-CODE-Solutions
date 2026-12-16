@@ -57,6 +57,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 ## String
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0125-valid-palindrome) |
 | [0257-binary-tree-paths](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0257-binary-tree-paths) |
 | [1945-sum-of-digits-of-string-after-convert](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/1945-sum-of-digits-of-string-after-convert) |
 ## Backtracking
@@ -104,6 +105,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0086-partition-list](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0086-partition-list) |
 | [0088-merge-sorted-array](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0088-merge-sorted-array) |
+| [0125-valid-palindrome](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0125-valid-palindrome) |
 | [0202-happy-number](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0283-move-zeroes) |
 | [0977-squares-of-a-sorted-array](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0977-squares-of-a-sorted-array) |
