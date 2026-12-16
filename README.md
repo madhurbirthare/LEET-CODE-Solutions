@@ -106,6 +106,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 | [0086-partition-list](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0086-partition-list) |
 | [0088-merge-sorted-array](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0125-valid-palindrome) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0202-happy-number](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0283-move-zeroes) |
 | [0977-squares-of-a-sorted-array](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0977-squares-of-a-sorted-array) |
@@ -135,6 +136,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0136-single-number) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0219-contains-duplicate-ii](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0283-move-zeroes) |
@@ -169,6 +171,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 ## Binary Search Tree
 |  |
 | ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0222-count-complete-tree-nodes](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0222-count-complete-tree-nodes) |
 | [0268-missing-number](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0268-missing-number) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
