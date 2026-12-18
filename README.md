@@ -101,6 +101,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 | [0670-maximum-swap](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0670-maximum-swap) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/2180-count-integers-with-even-digit-sum) |
+| [2520-count-the-digits-that-divide-a-number](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/2520-count-the-digits-that-divide-a-number) |
 ## Two Pointers
 |  |
 | ------- |
