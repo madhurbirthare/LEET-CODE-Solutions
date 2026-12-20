@@ -213,6 +213,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 | [0215-kth-largest-element-in-an-array](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0268-missing-number](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0268-missing-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0977-squares-of-a-sorted-array) |
+| [2231-largest-number-after-digit-swaps-by-parity](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/2231-largest-number-after-digit-swaps-by-parity) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -222,6 +223,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [1046-last-stone-weight](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/1046-last-stone-weight) |
+| [2231-largest-number-after-digit-swaps-by-parity](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/2231-largest-number-after-digit-swaps-by-parity) |
 ## Quickselect
 |  |
 | ------- |
