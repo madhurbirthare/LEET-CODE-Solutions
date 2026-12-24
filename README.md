@@ -107,6 +107,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 | [2180-count-integers-with-even-digit-sum](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/2180-count-integers-with-even-digit-sum) |
 | [2235-add-two-integers](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/2235-add-two-integers) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/2520-count-the-digits-that-divide-a-number) |
+| [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -159,6 +160,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1046-last-stone-weight](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/1046-last-stone-weight) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 ## Divide and Conquer
 |  |
 | ------- |
