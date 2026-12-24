@@ -65,6 +65,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 | ------- |
 | [0125-valid-palindrome](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0125-valid-palindrome) |
 | [0257-binary-tree-paths](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0257-binary-tree-paths) |
+| [0412-fizz-buzz](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0412-fizz-buzz) |
 | [1945-sum-of-digits-of-string-after-convert](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/1945-sum-of-digits-of-string-after-convert) |
 ## Backtracking
 |  |
@@ -102,6 +103,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 | [0268-missing-number](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0342-power-of-four) |
+| [0412-fizz-buzz](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0412-fizz-buzz) |
 | [0670-maximum-swap](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0670-maximum-swap) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/2180-count-integers-with-even-digit-sum) |
@@ -169,6 +171,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 ## Simulation
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0412-fizz-buzz) |
 | [1945-sum-of-digits-of-string-after-convert](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/1945-sum-of-digits-of-string-after-convert) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/2180-count-integers-with-even-digit-sum) |
 ## Greedy
