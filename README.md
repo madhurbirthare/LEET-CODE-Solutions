@@ -111,6 +111,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 | [2520-count-the-digits-that-divide-a-number](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2652-sum-multiples](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/2652-sum-multiples) |
+| [3024-type-of-triangle](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/3024-type-of-triangle) |
 ## Two Pointers
 |  |
 | ------- |
@@ -164,6 +165,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 | [1046-last-stone-weight](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/1046-last-stone-weight) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
+| [3024-type-of-triangle](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/3024-type-of-triangle) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -221,6 +223,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 | [0268-missing-number](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0268-missing-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [2231-largest-number-after-digit-swaps-by-parity](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/2231-largest-number-after-digit-swaps-by-parity) |
+| [3024-type-of-triangle](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/3024-type-of-triangle) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -235,4 +238,8 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
+## Polygons
+|  |
+| ------- |
+| [3024-type-of-triangle](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/3024-type-of-triangle) |
 <!---LeetCode Topics End-->
