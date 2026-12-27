@@ -105,6 +105,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 | [0342-power-of-four](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0342-power-of-four) |
 | [0412-fizz-buzz](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0412-fizz-buzz) |
 | [0670-maximum-swap](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0670-maximum-swap) |
+| [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1486-xor-operation-in-an-array](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/1486-xor-operation-in-an-array) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/2180-count-integers-with-even-digit-sum) |
