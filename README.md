@@ -108,6 +108,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1486-xor-operation-in-an-array](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/1486-xor-operation-in-an-array) |
+| [1822-sign-of-the-product-of-an-array](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/2180-count-integers-with-even-digit-sum) |
 | [2235-add-two-integers](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/2235-add-two-integers) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/2520-count-the-digits-that-divide-a-number) |
@@ -169,6 +170,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 | [1046-last-stone-weight](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/1046-last-stone-weight) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1550-three-consecutive-odds](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/1550-three-consecutive-odds) |
+| [1822-sign-of-the-product-of-an-array](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/2798-number-of-employees-who-met-the-target) |
 | [3024-type-of-triangle](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/3024-type-of-triangle) |
