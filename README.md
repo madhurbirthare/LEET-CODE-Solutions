@@ -168,6 +168,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1046-last-stone-weight](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/1046-last-stone-weight) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1550-three-consecutive-odds](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/1550-three-consecutive-odds) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/2798-number-of-employees-who-met-the-target) |
 | [3024-type-of-triangle](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/3024-type-of-triangle) |
