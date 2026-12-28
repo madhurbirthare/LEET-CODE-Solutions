@@ -67,6 +67,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 | [0257-binary-tree-paths](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0257-binary-tree-paths) |
 | [0412-fizz-buzz](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0412-fizz-buzz) |
 | [1945-sum-of-digits-of-string-after-convert](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/1945-sum-of-digits-of-string-after-convert) |
+| [3019-number-of-changing-keys](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/3019-number-of-changing-keys) |
 ## Backtracking
 |  |
 | ------- |
