@@ -66,6 +66,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 | [0125-valid-palindrome](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0125-valid-palindrome) |
 | [0257-binary-tree-paths](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0257-binary-tree-paths) |
 | [0412-fizz-buzz](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0412-fizz-buzz) |
+| [1832-check-if-the-sentence-is-pangram](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1945-sum-of-digits-of-string-after-convert](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/1945-sum-of-digits-of-string-after-convert) |
 | [2942-find-words-containing-character](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/2942-find-words-containing-character) |
 | [3019-number-of-changing-keys](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/3019-number-of-changing-keys) |
@@ -98,6 +99,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 | [0202-happy-number](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0202-happy-number) |
 | [0219-contains-duplicate-ii](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0268-missing-number) |
+| [1832-check-if-the-sentence-is-pangram](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/1832-check-if-the-sentence-is-pangram) |
 ## Math
 |  |
 | ------- |
