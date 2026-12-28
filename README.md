@@ -67,6 +67,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 | [0257-binary-tree-paths](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0257-binary-tree-paths) |
 | [0412-fizz-buzz](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0412-fizz-buzz) |
 | [1945-sum-of-digits-of-string-after-convert](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/1945-sum-of-digits-of-string-after-convert) |
+| [2942-find-words-containing-character](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/2942-find-words-containing-character) |
 | [3019-number-of-changing-keys](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/3019-number-of-changing-keys) |
 ## Backtracking
 |  |
@@ -175,6 +176,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 | [1822-sign-of-the-product-of-an-array](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/2798-number-of-employees-who-met-the-target) |
+| [2942-find-words-containing-character](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/2942-find-words-containing-character) |
 | [2974-minimum-number-game](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/2974-minimum-number-game) |
 | [3024-type-of-triangle](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/3024-type-of-triangle) |
 ## Divide and Conquer
