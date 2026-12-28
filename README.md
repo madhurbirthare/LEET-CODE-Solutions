@@ -175,6 +175,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 | [1822-sign-of-the-product-of-an-array](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/2798-number-of-employees-who-met-the-target) |
+| [2974-minimum-number-game](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/2974-minimum-number-game) |
 | [3024-type-of-triangle](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/3024-type-of-triangle) |
 ## Divide and Conquer
 |  |
@@ -187,6 +188,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 | [0412-fizz-buzz](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0412-fizz-buzz) |
 | [1945-sum-of-digits-of-string-after-convert](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/1945-sum-of-digits-of-string-after-convert) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/2180-count-integers-with-even-digit-sum) |
+| [2974-minimum-number-game](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/2974-minimum-number-game) |
 ## Greedy
 |  |
 | ------- |
@@ -233,6 +235,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 | [0268-missing-number](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0268-missing-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [2231-largest-number-after-digit-swaps-by-parity](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/2231-largest-number-after-digit-swaps-by-parity) |
+| [2974-minimum-number-game](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/2974-minimum-number-game) |
 | [3024-type-of-triangle](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/3024-type-of-triangle) |
 ## Prefix Sum
 |  |
@@ -244,6 +247,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 | [0215-kth-largest-element-in-an-array](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [1046-last-stone-weight](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/1046-last-stone-weight) |
 | [2231-largest-number-after-digit-swaps-by-parity](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/2231-largest-number-after-digit-swaps-by-parity) |
+| [2974-minimum-number-game](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/2974-minimum-number-game) |
 ## Quickselect
 |  |
 | ------- |
