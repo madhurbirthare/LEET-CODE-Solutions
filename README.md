@@ -65,6 +65,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 | ------- |
 | [0125-valid-palindrome](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0125-valid-palindrome) |
 | [0257-binary-tree-paths](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0257-binary-tree-paths) |
+| [0387-first-unique-character-in-a-string](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0412-fizz-buzz](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0412-fizz-buzz) |
 | [0657-robot-return-to-origin](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0657-robot-return-to-origin) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/1832-check-if-the-sentence-is-pangram) |
@@ -100,6 +101,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 | [0202-happy-number](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0202-happy-number) |
 | [0219-contains-duplicate-ii](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0268-missing-number) |
+| [0387-first-unique-character-in-a-string](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/1832-check-if-the-sentence-is-pangram) |
 ## Math
 |  |
@@ -264,4 +266,12 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 |  |
 | ------- |
 | [3024-type-of-triangle](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/3024-type-of-triangle) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0387-first-unique-character-in-a-string) |
+## Counting
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
