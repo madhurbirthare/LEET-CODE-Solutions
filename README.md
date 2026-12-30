@@ -23,6 +23,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 | [0257-binary-tree-paths](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0257-binary-tree-paths) |
 | [0404-sum-of-left-leaves](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0404-sum-of-left-leaves) |
 | [0513-find-bottom-left-tree-value](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0513-find-bottom-left-tree-value) |
+| [0515-find-largest-value-in-each-tree-row](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0572-subtree-of-another-tree](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0572-subtree-of-another-tree) |
 | [0617-merge-two-binary-trees](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0617-merge-two-binary-trees) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
@@ -38,6 +39,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 | [0257-binary-tree-paths](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0257-binary-tree-paths) |
 | [0404-sum-of-left-leaves](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0404-sum-of-left-leaves) |
 | [0513-find-bottom-left-tree-value](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0513-find-bottom-left-tree-value) |
+| [0515-find-largest-value-in-each-tree-row](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0572-subtree-of-another-tree](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0572-subtree-of-another-tree) |
 | [0617-merge-two-binary-trees](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0617-merge-two-binary-trees) |
 | [1026-maximum-difference-between-node-and-ancestor](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/1026-maximum-difference-between-node-and-ancestor) |
@@ -55,6 +57,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 | [0257-binary-tree-paths](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0257-binary-tree-paths) |
 | [0404-sum-of-left-leaves](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0404-sum-of-left-leaves) |
 | [0513-find-bottom-left-tree-value](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0513-find-bottom-left-tree-value) |
+| [0515-find-largest-value-in-each-tree-row](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0572-subtree-of-another-tree](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0572-subtree-of-another-tree) |
 | [0617-merge-two-binary-trees](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0617-merge-two-binary-trees) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
@@ -85,6 +88,7 @@ My LeetCode solutions in C++ to strengthen my Data Structures and Algorithms (DS
 | [0199-binary-tree-right-side-view](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0199-binary-tree-right-side-view) |
 | [0404-sum-of-left-leaves](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0404-sum-of-left-leaves) |
 | [0513-find-bottom-left-tree-value](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0513-find-bottom-left-tree-value) |
+| [0515-find-largest-value-in-each-tree-row](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0617-merge-two-binary-trees](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/0617-merge-two-binary-trees) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/madhurbirthare/LEET-CODE-Solutions/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## String Matching
